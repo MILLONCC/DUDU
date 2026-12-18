@@ -1,7 +1,7 @@
 {
-    "spider": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/本地仓/spider.jar",
+    "spider": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/spider.jar;sha256;704dd5f6c6e798a1f0d7e79822088ef8780e0c0be5c4c2b40b456bf9ee36933b",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-    "logo": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/本地仓/.版本.png",
+    "logo": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/logo.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "sites": [
         {

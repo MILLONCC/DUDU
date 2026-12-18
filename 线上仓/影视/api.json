@@ -1,7 +1,7 @@
 {
-    "spider": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/本地仓/spider.jar",
+    "spider": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/spider.jar;sha256;704dd5f6c6e798a1f0d7e79822088ef8780e0c0be5c4c2b40b456bf9ee36933b",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-    "logo": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/本地仓/.版本.png",
+    "logo": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/logo.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "sites": [
         {
@@ -333,7 +333,7 @@
             "key": "红果短剧",
             "name": "红果 • 短剧",
             "type": 3,
-            "api": "./py/红果短剧.py",
+            "api": "./py/红果短剧.py;sha256;1bc142a62702412c196b1fb85b5fe579fd83f9ee2fcdf8e415ec358264c260b8",
             "genre": "shortdrama"
         },
         {
