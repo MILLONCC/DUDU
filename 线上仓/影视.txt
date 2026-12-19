@@ -1,8 +1,8 @@
 {
-    "urls": [
-        {
-            "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/影视/api.json",
-            "name": "影视"
-        }
-    ]
+  "urls": [
+    {
+      "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/影视/api.json",
+      "name": "影视"
+    }
+  ]
 }
