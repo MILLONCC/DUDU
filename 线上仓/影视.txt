@@ -3,26 +3,6 @@
         {
             "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/影视/api.json",
             "name": "影视"
-        },
-        {
-            "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/动漫/api.json",
-            "name": "动漫"
-        },
-        {
-            "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/文艺/api.json",
-            "name": "文艺"
-        },
-        {
-            "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/教育/api.json",
-            "name": "教育"
-        },
-        {
-            "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/磁力/api.json",
-            "name": "磁力"
-        },
-        {
-            "url": "https://raw.githubusercontent.com/MILLONCC/DUDU/main/线上仓/云盘/api.json",
-            "name": "云盘"
         }
     ]
 }
